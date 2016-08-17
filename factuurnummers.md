@@ -13,7 +13,9 @@ In **admin/lang/lang3/menu_links.php** een nieuwe lijn gemaakt
     DEFINE("FACTNUM","Factuur nummer"); 
 In de gewone **/admin/menu_links.php** ongeveer lijn 344 een item toegevoegd 
 
-    <td align="left"><a href="../mac/factuur_nummer.php" target="main"><?php print FACTNUM;?></a>
+    <td align="left"><a href="../mac/factuur_nummer.php" target="main">
+    <?php print FACTNUM;?>
+    </a>
 
 Dan een eigen **mac/factuurnummer.php** beginnen maken.
 
