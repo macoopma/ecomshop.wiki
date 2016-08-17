@@ -30,3 +30,13 @@ Nu moet ik er nog voor zorgen dat zolang het factuurnummer niet ingegeven is, he
 Misschien nog niet zo moeilijk, eerst er voor zorgen dat er geen nummer meer automatisch toegekend wordt, en dan eens kijken of men nog een faktuur kan opvragen dan. Anders zal ik daar nog iets moeten voorzien.
 
 
+
+###Klantlogin  
+Als een klant op de link in zijn email klikt, moet hij eerst een taal kiezen, en dan een nic nummer ingeven. Dan komt hij op de **/klantlogin/login.php** pagina uit.  
+Op lijn 817 staat er een IF om te testen of er een factuur moet gemaakt worden. Ik ga die verstrengen om te testen of er ook een factuurnummer bestaat, anders geen link/download maken om een factuur te verkrijgen.  
+
+###Factuurnummers   
+Worden volgens mij in een functie invoice_number_generator toegekend, die staat in **/includes/factuur_nummer_maken.php**. Als ik daar gewoon lijn 34 in commentaar zet , dan zijn we der.   
+Ik zou ook in de **admin/detail.php** die een soort overzicht is het factuurnummer editeerbaar kunnen maken, want het wordt al getoond, dus waarom niet op dat moment een factuurnummer erbij opzetten. Ergens rond lijn 888 heb ik de plek gevonden waar het factuurnummer op de pagina gezet wordt. Ik ga dat in een FORM, met een INPUT zetten, en dan ook iets vooraan zetten om het factuurnummer te updaten, net zoals ik in de **mac/factuur_nummer.php** gedaan heb. Dat zijn pagina's die zichzelf oproepen voor een update door met de "action" of zoiets in te stellen welke parameter een update gekregen heeft als die zichzelf oproept.
+
+
