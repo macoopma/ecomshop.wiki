@@ -79,13 +79,11 @@ Gewone bestelling en kiezen voor Paypal :
 
 Ook nog een update gedaan in **/admin/detail.php** omdat je daar de betaalmethode kan instellen, ergens rond lijn 1009. Op enkele verschillende lijnen in die buurt.  
 
-![rrrrr](https://github.com/macoopma/ecomshop/blob/master/mac/betaling1.png)   
-
-[Betaling](https://github.com/macoopma/ecomshop/blob/master/mac/betaling1.png)  
+![Betaling](https://github.com/macoopma/ecomshop/blob/master/mac/betaling1.png)  
 
 Met betalen vanuit een open mandje en kiezen voor paypal, de optie add=0 staat op de url  
 
-[Betaling2](https://github.com/macoopma/ecomshop/blob/master/mac/betaling2.png)   
+![Betaling2](https://github.com/macoopma/ecomshop/blob/master/mac/betaling2.png)   
 
 als ik dat met Mollie doe krijg ik ook een eenvoudigere pagina (zonder de 1/2/3/4 bovenaan)   
 **mollie_payment.php** zet een record bij in de tabel, en maakt een pagina met een Mollie logo aan, als je daar op klikt roept dit **/mollie_payment_exec.php**  aan en die gaat een paar variabelen zetten en de eigenlijke oproep naar de site van mollie doen.  
