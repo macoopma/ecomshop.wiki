@@ -79,6 +79,8 @@ Gewone bestelling en kiezen voor Paypal :
 
 Ook nog een update gedaan in **/admin/detail.php** omdat je daar de betaalmethode kan instellen, ergens rond lijn 1009. Op enkele verschillende lijnen in die buurt.  
 
+![rrrrr](https://github.com/macoopma/ecomshop/blob/master/mac/betaling1.gif)   
+
 [Betaling](https://github.com/macoopma/ecomshop/blob/master/mac/betaling1.gif)  
 
 Met betalen vanuit een open mandje en kiezen voor paypal, de optie add=0 staat op de url  
