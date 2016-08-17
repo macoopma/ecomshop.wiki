@@ -7,8 +7,8 @@ Op het einde van het **site_config** script wordt de hele configuratie opnieuw w
 
 Ik denk dat ik voor Mollie 3 variabelen ga nodig hebben:  
 1. Betaling met Mollie ja/nee ($MolliePayment = yes/no)
-2. API_key ($MollieKey)
-3. Webhook URL ($MollieReturn)
+1. API_key ($MollieKey)
+1. Webhook URL ($MollieReturn)
 
 Bij bestellingen is er een **/selecteer_betaling.php** , waar ik nu de keuze krijg uit Paypal en bankoverschrijving. Als ik bankoverschrijving kies kom ik direct op **/bevestigd.php** , kies ik voor paypal dan kom ik uit op **/betaling_met_paypal.php** (en als ik daar op het logo klik kom ik ergens uit dat niet werkt ?)
 Dit is een script dat zichzelf aanroept , de eerste keer presenteert die de verschillende betalingsmogelijkheden, en als die zichzelf aanroept is er een methode gekozen en gaat die communiceren met de “betalingsserver”.  
