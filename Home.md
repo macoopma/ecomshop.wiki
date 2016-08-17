@@ -1,5 +1,5 @@
 de eerste pagina
-![sstem](img/vote.gif)
+![sstem](https://github.com/macoopma/ecomshop/blob/master/img/vote.gif)
 
 De http://lederwinkel/admin/index.php doet bijkbaar een check op de domainnaam, en als die niet lederwinkel.be is stuurt die mij direct naar ecomshop.be/niet_toegelaten of zoiets ;-)    
 De pagina zelf is encrypted, en hier: http://textfiles.com/uploads/sourcecop.txt en hier : 
