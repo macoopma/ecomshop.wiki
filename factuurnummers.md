@@ -1,8 +1,8 @@
 ## Factuurnummers probleem
 
 Twee dingen die ik moet doen:  
-2 Ervoor zorgen dat klanten niet meer automatisch een factuur krijgen (gebeurd dat ?) of dat ze er een zelf kunnen maken.
-4 Iets maken zodat Luigi zelf een factuurnummer kan ingeven.
+* Ervoor zorgen dat klanten niet meer automatisch een factuur krijgen (gebeurd dat ?) of dat ze er een zelf kunnen maken.  
+* Iets maken zodat Luigi zelf een factuurnummer kan ingeven.
 
 Als ik ervoor zorg dat er geen automatisch factuurnummer meer wordt toegekend, en het menu (/admin/menu_links.php) een nieuwe pagina maakt waar hij voor een bepaalde bestelling het factuurnummer met de hand kan ingeven (user_orders.users_fact_num) – pas op want er staan een paar speciale tekens in (||100000).
 
