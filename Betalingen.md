@@ -5,7 +5,7 @@ Ik ga daar zelf een paar variabelen aan toevoegen om betaling met Mollie mogelij
 Onder **/admin/lang/lang3/site_config.php** staan de nederlandse begrippen die op de pagina’s staan.  
 Op het einde van het **site_config** script wordt de hele configuratie opnieuw weggeschreven, en ook de **myssql_connect.php**, als je een variable wil toevoegen aan de configuratie zul je er dus ook voor moeten zorgen dat die hier weggeschreven wordt. De waarden worden hier allemaal uit de _POST array gehaald.
 
-Ik denk dat ik voor Mollie 3 variabelen ga nodig hebben:  
+Ik denk dat ik voor Mollie 3 variabelen ga nodig hebben:     
 1. Betaling met Mollie ja/nee ($MolliePayment = yes/no)
 1. API_key ($MollieKey)
 1. Webhook URL ($MollieReturn)
