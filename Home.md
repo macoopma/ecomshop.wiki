@@ -9,4 +9,4 @@ gewoon EVAL veranderen in highlight_string.
 In ieder geval, ik heb het eens geprobeerd, en het schijnt te werken. Je krijgt gewoon de PHP source te zien in de browser, en copy/paste die in de plaats van de originele index.php  
 Er zijn nog een paar geencrypteerd source files, bv admin_inc.php en adminstart.php maar die kunnen voor het moment nog geen kwaad precies …
 
-[factuurnummers]
+[[factuurnummers]]
