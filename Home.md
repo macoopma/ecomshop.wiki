@@ -1,7 +1,6 @@
 de eerste pagina
 
 De http://lederwinkel/admin/index.php doet bijkbaar een check op de domainnaam, en als die niet lederwinkel.be is stuurt die mij direct naar ecomshop.be/niet_toegelaten of zoiets ;-) 
-
 De pagina zelf is encrypted, en hier: http://textfiles.com/uploads/sourcecop.txt en hier : 
 
 <http://www.blackhatworld.com/blackhat-seo/general-scripting-chat/702459-how-decode-sourcecop-encrypted-php-file.html> geven ze tips hoe je die kan decrypteren.
