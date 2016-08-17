@@ -24,9 +24,9 @@ En om te updaten uit **admin/detail.php** , dat is een pagina met een hoop updat
 
 Om dat nu op de shop.coopmans te zetten moet ik 3 bestanden uploaden:
 
-* /admin/lang/lang3/menu_links.php
-* /admin/menu_links.php
-* /mac/factuur_nummer.php
+1. /admin/lang/lang3/menu_links.php
+1. /admin/menu_links.php
+1. /mac/factuur_nummer.php
 
 Nu moet ik er nog voor zorgen dat zolang het factuurnummer niet ingegeven is, het ook niet op de klant portaal komt. 
 Misschien nog niet zo moeilijk, eerst er voor zorgen dat er geen nummer meer automatisch toegekend wordt, en dan eens kijken of men nog een faktuur kan opvragen dan. Anders zal ik daar nog iets moeten voorzien.
