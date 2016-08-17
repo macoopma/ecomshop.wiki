@@ -13,7 +13,7 @@ Ik denk dat ik voor Mollie 3 variabelen ga nodig hebben:
 Bij bestellingen is er een **/selecteer_betaling.php** , waar ik nu de keuze krijg uit Paypal en bankoverschrijving. Als ik bankoverschrijving kies kom ik direct op **/bevestigd.php** , kies ik voor paypal dan kom ik uit op **/betaling_met_paypal.php** (en als ik daar op het logo klik kom ik ergens uit dat niet werkt ?)
 Dit is een script dat zichzelf aanroept , de eerste keer presenteert die de verschillende betalingsmogelijkheden, en als die zichzelf aanroept is er een methode gekozen en gaat die communiceren met de “betalingsserver”.  
 Ik ga hier dus iets tussensteken als:
-    if($MolliePayment == "yes") { }
+    `if($MolliePayment == "yes") { }`
 
 Alhoewel dat het voor sommige betalings methoden anders werkt, bv voor paypal roept die niet zichzelf aan, maar een ander script (**/betaling_met_paypal.php**) , paynl zit in **/paynl/paynl_payment.php**, moneybookers : **/moneybookers/payment.php** 
 
