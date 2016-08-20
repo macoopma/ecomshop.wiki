@@ -1,5 +1,4 @@
-de eerste pagina
-![sstem](https://github.com/macoopma/ecomshop/blob/master/img/vote.gif)
+# Ecomshop #
 
 De http://lederwinkel/admin/index.php doet bijkbaar een check op de domainnaam, en als die niet lederwinkel.be is stuurt die mij direct naar ecomshop.be/niet_toegelaten of zoiets ;-)    
 De pagina zelf is encrypted, en hier: http://textfiles.com/uploads/sourcecop.txt en hier : 
@@ -11,3 +10,4 @@ In ieder geval, ik heb het eens geprobeerd, en het schijnt te werken. Je krijgt 
 Er zijn nog een paar geencrypteerd source files, bv admin_inc.php en adminstart.php maar die kunnen voor het moment nog geen kwaad precies …
 
 [[factuurnummers]]
+[[markdown]]
