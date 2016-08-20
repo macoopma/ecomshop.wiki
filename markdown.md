@@ -1,1 +1,25 @@
-Dit is een verzameling van markdown
+Dit is een verzameling van markdown, [hier](https://guides.github.com/features/mastering-markdown/) staat meer uitleg
+
+ 
+\# Heading1   
+# Heading1   
+\## Heading2 
+## Heading2 
+\** bold \** \_italic\_
+**bold** _italic_
+    
+unordered list 
+* item1
+ * sub item 1_1
+ * sub item 1_2
+* item2
+* item3  
+
+ordered list
+ 1. item1
+  1. sub item 1_1
+  1. sub item 1_2
+ 1. item2
+ 1. item3
+
+  
