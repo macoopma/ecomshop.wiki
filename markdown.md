@@ -24,10 +24,10 @@ unordered list
 
 ordered list 
 <BR>1. item1
-<BR>&nbsp;&nbsp;&nbsp;&nbsp;\1. sub item 1_1
-<BR>&nbsp;&nbsp;&nbsp;&nbsp;\1. sub item 1_2
-<BR>\1. item2
-<BR>\1. item3  
+<BR>&nbsp;&nbsp;&nbsp;&nbsp;1. sub item 1_1
+<BR>&nbsp;&nbsp;&nbsp;&nbsp;1. sub item 1_2
+<BR>1. item2
+<BR>1. item3  
 
 ordered list
  1. item1
