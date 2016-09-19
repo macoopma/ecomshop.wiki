@@ -9,6 +9,13 @@ Dit is een verzameling van markdown, [hier](https://guides.github.com/features/m
 **bold** _italic_
     
 unordered list 
+\* item1
+ \* sub item 1_1
+ \* sub item 1_2
+\* item2
+\* item3  
+
+unordered list 
 * item1
  * sub item 1_1
  * sub item 1_2
