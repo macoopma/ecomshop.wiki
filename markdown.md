@@ -9,9 +9,9 @@ Dit is een verzameling van markdown, [hier](https://guides.github.com/features/m
 **bold** _italic_
   
 unordered list 
-<BR> \* item1
-<BR>&nbsp \* sub item 1_1
-<BR>&nbsp \* sub item 1_2
+<BR>\* item1
+<BR>   \* sub item 1_1
+<BR>   \* sub item 1_2
 <BR>\* item2
 <BR>\* item3  
 
