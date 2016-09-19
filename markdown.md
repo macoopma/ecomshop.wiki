@@ -10,7 +10,7 @@ Dit is een verzameling van markdown, [hier](https://guides.github.com/features/m
   
 unordered list 
 <BR>\* item1
-<BR>   \* sub item 1_1
+<BR>&nbsp;&nbsp;\* sub item 1_1
 <BR>   \* sub item 1_2
 <BR>\* item2
 <BR>\* item3  
