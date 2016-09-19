@@ -10,6 +10,7 @@ Dit is een verzameling van markdown, [hier](https://guides.github.com/features/m
     
 unordered list 
 \* item1
+
  \* sub item 1_1
  \* sub item 1_2
 \* item2
