@@ -7,9 +7,9 @@ Dit is een verzameling van markdown, [hier](https://guides.github.com/features/m
 ## Heading2 
 \** bold \** \_italic\_
 **bold** _italic_
-    
+  
 unordered list 
-\* item1
+<BR> \* item1
 
  \* sub item 1_1
  \* sub item 1_2
